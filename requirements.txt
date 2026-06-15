@@ -1,0 +1,28 @@
+# EN: Dante & Virgilio - Python Object-Oriented Version
+# IT: Dante & Virgilio - Versione Python orientata agli oggetti
+
+# EN: Required dependencies for the game
+# IT: Dipendenze necessarie per il gioco
+
+# EN: Pillow for image rendering
+# IT: Pillow per il rendering delle immagini
+Pillow>=10.1.0
+
+# EN:
+# Tkinter is included with standard Python, no need to install it
+# but if necessary on some Linux systems:
+# python3-tk (to be installed with apt-get on Ubuntu/Debian)
+# IT:
+# Tkinter è incluso con Python standard, non serve installarlo
+# ma se necessario su alcuni sistemi Linux:
+# python3-tk (da installare con apt-get su Ubuntu/Debian)
+
+
+# EN:
+# Note:
+# - Tkinter is the standard GUI library of Python
+# - Pillow handles image creation and manipulation
+# IT:
+# Note:
+# - Tkinter è la libreria GUI standard di Python
+# - Pillow gestisce la creazione e manipolazione delle immagini
